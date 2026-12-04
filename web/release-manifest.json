@@ -1,0 +1,180 @@
+{
+  "name": "LunarX Parking",
+  "version": "1.0.0",
+  "stage": "first public release — LunarX Parking 1.0.0",
+  "schema_version": 3,
+  "format": "offline HTML/CSS/JavaScript",
+  "profile": "modular schema-v3 offline HTML/CSS/JavaScript — unified Pátio, visual design, durable receivables, official intro/branding separation",
+  "storage_namespace": "lunarx_parking_modular_v1_*",
+  "entrypoint": "index.html",
+  "generated_at_utc": "2026-11-07T20:46:23.733Z",
+  "file_count": 29,
+  "hashed_file_count": 28,
+  "manifest_self_hash_excluded": true,
+  "runtime_dependencies": [],
+  "validation": {
+    "javascript_syntax": "pass_16_checked",
+    "css_parse": "pass_7_files",
+    "html_structure_and_local_refs": "pass_all_own_asset_refs_resolve_including_app_js_query",
+    "official_png_sha256": "pass_original_unchanged",
+    "brand_ownership_harness": "pass_25_of_25_inline_chromium",
+    "existing_storage_and_backup_synthetic": "pass_inline_harness",
+    "live_browser_file_and_http_navigation": "file_blocked_by_administrator_HTTP_not_retested",
+    "financial_suite_47": "not_available_in_input",
+    "cash_checkout_reports_end_to_end": "not_tested",
+    "native_platform_builds": "not_executed",
+    "archive_integrity": "pass",
+    "intro_5s_source_timing": "5000ms_full_brand_visibility_plus_330ms_termination_5330ms_total_normal_and_reduced",
+    "prior_chromium_harness": "25_of_25_historical_before_new_revision",
+    "intro_5s_direct_file_navigation": "not_tested_blocked_by_managed_chromium_policy",
+    "prior_intro_5s_inline_chromium": "pass_fade_4671.6ms_removed_5002.3ms_reduced_351.1ms_no_js_errors",
+    "intro_5s_inline_chromium": "pass_23_of_23_normal_5000.7ms_reduced_5000.4ms_no_console_or_JS_errors",
+    "fullscreen_button_removed": "pass_html_JS_CSS_removed_while_legacy_setting_retained",
+    "normal_vs_reduced_motion": "both_hold_5_seconds_reduced_motion_disables_animation_only",
+    "direct_file_open_current": "not_tested_blocked_ERR_BLOCKED_BY_ADMINISTRATOR",
+    "windows_r2": "validação anterior é histórica; veja RELATORIO_WINDOWS_1.0.0_IMPRESSAO_SEGURANCA_PTBR.md",
+    "responsive_revision": "Veja evidence/responsividade e README_RESPONSIVIDADE_PTBR.md; evidências anteriores são históricas."
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "size": 14692,
+      "sha256": "12fc1964d3f16c3b8ca3c725b2f9c161fc92b77a5928b0b979604295007d0e86"
+    },
+    {
+      "path": "VALIDACAO_RELEASE_1.0.0.md",
+      "size": 10251,
+      "sha256": "5cd6917a1ab56379badaa5650e16ff948dc748ac4fae0ea7d5aad48970c24e09"
+    },
+    {
+      "path": "VALIDATION.md",
+      "size": 8023,
+      "sha256": "d1de50439c1a12f069823165f1d88c6e79d30e2c50fdb0ddb8218f71af4b2eac"
+    },
+    {
+      "path": "assets/branding/lunarx-parking-logo.png",
+      "size": 2147411,
+      "sha256": "de174ae6a12e8b2e7d77837938f28552238d2fb997b92cd63fd882b766e78244"
+    },
+    {
+      "path": "assets/css/base.css",
+      "size": 2975,
+      "sha256": "874910f2ff59f2f0c9989b81eb94bd43c478afa222985ca206d19136e665f4bc"
+    },
+    {
+      "path": "assets/css/components.css",
+      "size": 25701,
+      "sha256": "1e1e020e3867d7f28f6e8450281a061511db99b6aa70fd335450b814c847192d"
+    },
+    {
+      "path": "assets/css/layout.css",
+      "size": 6177,
+      "sha256": "97a6b4c952a9d1ca3a3fc9c89c3f9909e24c2d7870d91240fcfaed36d674337f"
+    },
+    {
+      "path": "assets/css/modules.css",
+      "size": 9162,
+      "sha256": "a7174886cd5c178977f7f95021ddbecb6e43937b0d4a08cbdf48ee589450d6a8"
+    },
+    {
+      "path": "assets/css/print.css",
+      "size": 2139,
+      "sha256": "ca8bb2e05872401afb961304bc6c386371449d27d6880c43c049cd5266dcbecd"
+    },
+    {
+      "path": "assets/css/responsive.css",
+      "size": 7331,
+      "sha256": "f28d414ff5f2242d692901169948b07934ea946a9f9e20415c329d7c67259da8"
+    },
+    {
+      "path": "assets/css/tokens.css",
+      "size": 1703,
+      "sha256": "75b6e8efcab47f324a996a046deb1314674cd3bfbddcbcad24ec19346a034a94"
+    },
+    {
+      "path": "assets/js/app.js",
+      "size": 8893,
+      "sha256": "ba52fc3b6e91714e41537f481f8943449230d4609ad783e894dd0ec65571b8fd"
+    },
+    {
+      "path": "assets/js/core/constants.js",
+      "size": 4000,
+      "sha256": "8bbcfe976913d41a2a253e9f7631609a66316e2dd4c4ce883f51f2d6366bd479"
+    },
+    {
+      "path": "assets/js/core/storage.js",
+      "size": 684,
+      "sha256": "6da2fd8d9517deb9fbd5c7e5becfad54afd91c623db769f172fea16321c865c6"
+    },
+    {
+      "path": "assets/js/core/store.js",
+      "size": 27309,
+      "sha256": "9f551ad0d912220b4adad46db97b897e7b3a3a09adc1fce3cd7cc0cd5413af74"
+    },
+    {
+      "path": "assets/js/core/ui.js",
+      "size": 8623,
+      "sha256": "484e9ac77fe81f9a526597265bd47eeed39107f485d89fd8f9e3bf14214b255e"
+    },
+    {
+      "path": "assets/js/core/utils.js",
+      "size": 5753,
+      "sha256": "b7d4c0dae963164f652c50cf4ba91a604b6a06a943f95cfbd5a84dcb926a140b"
+    },
+    {
+      "path": "assets/js/modules/auth.js",
+      "size": 16861,
+      "sha256": "3df37945f6edcc74a795330dd5e11d0f2a62104d4d7dba848a07aae945aead8c"
+    },
+    {
+      "path": "assets/js/modules/cash.js",
+      "size": 10711,
+      "sha256": "1037074af6c317c07b51d35d1f5963dd882e03cf2a54c449a1af77f5b71d5970"
+    },
+    {
+      "path": "assets/js/modules/config.js",
+      "size": 31065,
+      "sha256": "f008c121f9a01ee9b5a707efbe4572bcf9d5a167fae06647c602ce495762b8f5"
+    },
+    {
+      "path": "assets/js/modules/customers.js",
+      "size": 22349,
+      "sha256": "d076221ad6f4386e88b514db34a217f2393932e5bb0de10d764406cad5225d71"
+    },
+    {
+      "path": "assets/js/modules/history.js",
+      "size": 7056,
+      "sha256": "21d8a07fbedf17c58592f522069c155942b4cfb612ee0df2a3fc3a4a47470488"
+    },
+    {
+      "path": "assets/js/modules/parking.js",
+      "size": 30378,
+      "sha256": "563f27081b12ecc59514f752b406245ea0ef6c1c98c23e24fe7d9e2dc38160c7"
+    },
+    {
+      "path": "assets/js/modules/reports.js",
+      "size": 17677,
+      "sha256": "9bdc523d9f1debc61cadbee6e560863e74208afef1dfceab3b35e046cb1a9591"
+    },
+    {
+      "path": "assets/js/services/backup.js",
+      "size": 7120,
+      "sha256": "1f81b12f30aa3ef27e92319fbc9223b3b9f9fe51ec742d50b4d00cac8da13bf6"
+    },
+    {
+      "path": "assets/js/services/pricing.js",
+      "size": 9265,
+      "sha256": "aecd364730b95347a9714c2289234eb79962caa7b227dc166533128acc8c5e8d"
+    },
+    {
+      "path": "assets/js/services/printing.js",
+      "size": 13659,
+      "sha256": "7a6bd95da5511082a66ce6245271d0010c446caf0d9d29adcf35c674a9579e3c"
+    },
+    {
+      "path": "index.html",
+      "size": 37370,
+      "sha256": "9cbab6988bc4f7a3879189cbacd81a74860045ddedad3ec30f01530d8c8a7421"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "lunarx-parking",
+  "version": "1.0.0",
+  "description": "LunarX Parking",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "build:win": "electron-builder --win nsis --x64",
+    "test:ui": "node tests/printer-ui.cjs",
+    "test:responsive": "node tests/responsive.cjs",
+    "test:flows": "node tests/flows-responsive.cjs",
+    "test:electron": "node tests/electron-smoke.cjs",
+    "test:responsive:electron": "node tests/responsive-electron.cjs",
+    "test:preservation": "node tests/preservation-electron.cjs",
+    "manifest": "node scripts/update-manifest.cjs",
+    "test:access": "node tests/access-flows.cjs"
+  },
+  "keywords": [],
+  "author": "LunarX Studios",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "productName": "LunarX Parking",
+  "build": {
+    "appId": "com.lunarxparking.lx",
+    "productName": "LunarX Parking",
+    "files": [
+      "main.js",
+      "printer-service.js",
+      "preload.js",
+      "web/**/*",
+      "icon.ico"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "icon.ico",
+      "artifactName": "LunarX-Parking-Setup-1.0.0.exe",
+      "electronLanguages": [
+        "pt-BR"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "script": "nsis-custom/installer.nsi",
+      "differentialPackage": false
+    },
+    "publish": null
+  },
+  "devDependencies": {
+    "electron": "45.2.3",
+    "electron-builder": "26.18.0",
+    "playwright": "1.58.2"
+  }
+}
